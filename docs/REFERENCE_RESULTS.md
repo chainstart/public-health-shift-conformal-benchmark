@@ -15,8 +15,8 @@ primary analysis and separately labelled additional experiments.
 | Complete supplementary article | [`supplementary/`](supplementary/README.md) | Sections S1–S21 in the author-authorized public PDF; archived as a separate file in Zenodo v1.4.21 (DOI 10.5281/zenodo.24359089) |
 
 `examples/health-study/` is derived from the v1.4.15 experiment code, with article documents excluded;
-current manuscript-free support is v1.4.16,
-[10.5281/zenodo.23476545](https://doi.org/10.5281/zenodo.23476545).
+current manuscript-free support is v1.4.22,
+[10.5281/zenodo.25146676](https://doi.org/10.5281/zenodo.25146676).
 It includes code and small derived reference summaries, not raw patient records,
 trained weights or prediction arrays. The source archive's inventory and
 reproduction instructions retain their original meaning within this directory.

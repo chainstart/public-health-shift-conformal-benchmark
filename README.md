@@ -1,5 +1,7 @@
 # Public-Health and Clinical Tabular Shift-Conformal Benchmark
 
+[Reproduce the study](examples/health-study/START_HERE.md) with the offline audit or rerun the primary models using verified provider files.
+
 [中文说明](README.zh-CN.md)
 
 A reusable evaluation suite for binary conformal prediction under public-health
@@ -86,10 +88,10 @@ controls. Independent cardiac and sepsis extensions are separate case studies.
 
 The maintained interface is version **2.0.0**. The immutable historical
 [`paper-release`](https://github.com/chainstart/public-health-shift-conformal-benchmark/releases/tag/paper-release)
-remains available. The latest published code-and-results support archive is **v1.4.16**,
-[DOI 10.5281/zenodo.23476545](https://doi.org/10.5281/zenodo.23476545).
-The interface and the paper-support archive have separate version numbers;
-support v1.4.16 excludes article documents; scientific code and original results are retained.
+remains available. The latest published code-and-results support archive is **v1.4.22**,
+[DOI 10.5281/zenodo.25146676](https://doi.org/10.5281/zenodo.25146676).
+The interface and the paper-support archive have separate version numbers.
+Support v1.4.22 retains the scientific code and results. The supplementary PDF is a separate file.
 See [verified scope](docs/VERIFICATION.md) and the [fixed-300 reference run](reference/fixed300/README.md).
 Use [CITATION.cff](CITATION.cff), and report the exact commit/tag, protocol,
 cohort inputs, model seeds, calibration budget and method information access.

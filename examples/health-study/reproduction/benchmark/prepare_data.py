@@ -49,6 +49,8 @@ def main():
         record={'checked_at':datetime.now(timezone.utc).isoformat(),'files':results}
         (a.out/'remote-source-checks.json').write_text(json.dumps(record,indent=2)+'\n')
         print('Valid remote file signatures:',sum(r['valid_file_signature'] for r in results),'/',len(results),flush=True)
+    manifest = Path(__file__).resolve().parents[2]/'results/data_preparation/provider-inputs.json'
+    pinned = {row['local_path']: row for row in json.loads(manifest.read_text())}
     receipts=[]
     for dataset,release,identifier,url,path,kind in items:
         if not path.exists():
@@ -64,6 +66,9 @@ def main():
                 temporary.replace(path)
             finally:
                 temporary.unlink(missing_ok=True)
+        expected = pinned[path.relative_to(root).as_posix()]
+        if path.stat().st_size != expected['bytes'] or digest(path) != expected['sha256']:
+            raise ValueError(f'Provider bytes differ from the reference for {identifier}')
         with path.open('rb') as f:assert valid_header(f.read(160),kind),identifier
         if kind=='zip':
             with zipfile.ZipFile(path) as z:
@@ -71,7 +76,8 @@ def main():
                 if dataset=='UCI':assert 'diabetic_data.csv' in z.namelist()
         receipts.append(dict(dataset=dataset,release=release,file_identifier=identifier,url=url,
                              local_path=str(path.relative_to(root)),bytes=path.stat().st_size,sha256=digest(path)))
-    (a.out/'provider-inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
+    if (a.out/'provider-inputs.json').resolve() != manifest:
+        (a.out/'provider-inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
     sys.path.insert(0,str(root))
     from scripts.run_public_shift_benchmark_v2 import prepare_brfss_multiyear,prepare_nhanes_multicycle,prepare_uci_with_pseudo
     import numpy as np

@@ -1,12 +1,12 @@
 {
   "sources": [
     {
-      "original_path": "/home/biostar/work/projects/ara/projects/public-shift-conformal-benchmark-v3/writing/scripts/plot_quality_by_task.py",
+      "original_path": "writing/scripts/plot_quality_by_task.py",
       "archived_copy": "research/jbi-r1-20261009/original_plotters/plot_quality_by_task.py",
       "sha256": "0dba40ad7493dddbecfec4a35fc68f9be48f060cb89d18cae732ae2f629f9a5c"
     },
     {
-      "original_path": "/home/biostar/work/projects/ara/projects/public-shift-conformal-benchmark-v3/benchmark_release/public_health_shift_conformal_benchmark_v3/scripts/create_manuscript_figures.py",
+      "original_path": "benchmark_release/public_health_shift_conformal_benchmark_v3/scripts/create_manuscript_figures.py",
       "archived_copy": "research/jbi-r1-20261009/original_plotters/create_manuscript_figures.py",
       "sha256": "685caad4f3ff11f22a8fff5b82de26c0cf35f9677e9732e2780f9ba33bf2ac95"
     }

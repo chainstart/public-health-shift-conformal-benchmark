@@ -1,3 +1,5 @@
+Start with [the reproduction guide](START_HERE.md) for support 1.4.22.
+
 # Health-data experiment example
 
 This directory contains reproducible experiment code, data-source recipes,

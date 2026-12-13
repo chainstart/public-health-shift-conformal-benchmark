@@ -22,7 +22,7 @@ collections and six related conditions are not additional independent primary
 benchmark datasets or pooled into either preceding median.
 
 `supplement/figures/` and `supplement/tables/` contain experimental figure assets
-and numerical table fragments. The supplementary article itself is not distributed.
+and numerical table fragments. The supplementary PDF is distributed separately on Zenodo.
 Current implementations, acquisition instructions and results remain associated
 with their named protocol.
 For infinite thresholds the ordinary real-valued threshold SD is undefined:

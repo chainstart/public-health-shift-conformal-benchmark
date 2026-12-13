@@ -1,3 +1,5 @@
+Start with [the reproduction guide](START_HERE.md) for support 1.4.22.
+
 # Additional outcome-blind experiment
 
 Read PROTOCOL_MAP.md for the separate original primary and institutional protocols. The commands below run from this archive root and reproduce the additional experiment.
@@ -19,7 +21,7 @@ python -m venv .venv
 ## Provider inputs and outcome-blind predictions
 
 ```
-.venv/bin/python reproduction/benchmark/prepare_data.py --lab-root reproduction --out results/data_preparation --download --probe-urls --rebuild-cohorts
+.venv/bin/python reproduction/benchmark/prepare_data.py --lab-root reproduction --out local-provider-receipt --download --rebuild-cohorts
 .venv/bin/python reproduction/exp/source_role_outcome_blind_20260725/generate.py --lab-root reproduction
 ```
 

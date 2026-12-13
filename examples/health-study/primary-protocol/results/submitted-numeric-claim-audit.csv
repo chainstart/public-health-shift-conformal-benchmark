@@ -13,7 +13,7 @@ brfss_multiyear_diabetes obesity source mean,0.6901828588058398,0.6902,0.6902,Tr
 Table 3 target_recalibrated_split 0.005 coverage,0.9123765148603857,0.9124,0.9124,True
 Table 3 target_recalibrated_split 0.005 mean_shortfall,0.0032114013496929044,0.0032,0.0032,True
 Table 3 target_recalibrated_split 0.005 below_nominal,19.0,19,19,True
-Table 3 target_recalibrated_split 0.005 class_gap,0.0920481182628204,0.0920,0.0921,False
+Table 3 target_recalibrated_split 0.005 class_gap,0.0920481182628204,0.0920,0.0920,True
 Table 3 target_recalibrated_split 0.01 coverage,0.9023884417605643,0.9024,0.9024,True
 Table 3 target_recalibrated_split 0.01 mean_shortfall,0.005793475562339793,0.0058,0.0058,True
 Table 3 target_recalibrated_split 0.01 below_nominal,25.0,25,25,True

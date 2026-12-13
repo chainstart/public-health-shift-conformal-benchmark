@@ -1,5 +1,7 @@
 # 公共健康与临床部署变化下的共形预测基准
 
+[论文复现指南](examples/health-study/START_HERE.md) 提供离线数值核对、原始数据校验和主实验重跑命令。
+
 这个仓库提供一套可复用的评测规则和工具：其他研究者可以接入自己的二分类
 共形校准方法，在相同的队列、部署变化场景、校准抽样和指标下与基线比较。
 **我们的论文实验是使用该基准的一个样例，图表和实验记录是样例输出。**
@@ -54,5 +56,5 @@ python -m benchmark compare --input work/health/results.csv --out work/health/co
 原论文主分析与新增 outcome-blind 协议有明确区别，不能混用结果。
 见 [协议说明](examples/health-study/PROTOCOL_MAP.md) 和 [基准定义](docs/BENCHMARK.md)。
 
-GitHub 接口版本为 2.0.0；Zenodo 代码与结果支撑包版本为 1.4.16，
-DOI [10.5281/zenodo.23476545](https://doi.org/10.5281/zenodo.23476545)。两者版本分别管理。
+GitHub 接口版本为 2.0.0。Zenodo 代码与结果支撑包版本为 1.4.22，
+DOI [10.5281/zenodo.25146676](https://doi.org/10.5281/zenodo.25146676)。两者版本分别管理。

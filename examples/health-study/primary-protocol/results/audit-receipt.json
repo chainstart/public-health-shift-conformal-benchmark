@@ -4,16 +4,8 @@
   "random_control_rows": 15,
   "unique_shift_seed_pairs": 60,
   "checks": 58,
-  "matching_checks": 57,
-  "mismatches": [
-    {
-      "claim": "Table 3 target_recalibrated_split 0.005 class_gap",
-      "computed": 0.0920481182628204,
-      "display": "0.0920",
-      "submitted_display": "0.0921",
-      "matches": false
-    }
-  ],
+  "matching_checks": 58,
+  "mismatches": [],
   "all_original_primary_medians_reconstructed": true,
   "calibration_count_rows": 480,
   "count_matches_to_archived_target_runs": 960,

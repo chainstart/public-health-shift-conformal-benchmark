@@ -16,7 +16,7 @@ python render_primary_graphical_abstract.py --results plot-inputs --paper-root r
 
 The first command independently aggregates archived observations and reconstructs retrospective stratified calibration class counts. It does not rerun historical source-model fitting or independently recover historical row-level predictions. Original fitting can be run in a separate working copy with `python archived-release/scripts/run_public_shift_benchmark.py`, after acquiring provider data. Input hashes, the archived protocol and recorded dependency versions identify the reference; a changed provider file or environment must not be represented as an identical historical execution.
 
-The main audit checks 58 printed statistics/cells. 57 agree. The one confirmed rounding discrepancy is the 0.5% ordinary-target class gap: 0.0920481182628204 rounds to 0.0920 rather than 0.0921. The archived original table remains unchanged. The primary medians 0.9009/0.8620/0.9011/0.9012 and correlations 0.946/0.961 are reconstructed. Condition-bootstrap intervals and nominal p values describe related benchmark conditions, not independent deployment populations.
+All 58 checks agree with the current reported values. For the 0.5% ordinary-target class gap, support 1.4.22 updates the legacy check from 0.0921 to 0.0920. The underlying value is 0.0920481182628204. The archived original table remains unchanged. The primary medians 0.9009/0.8620/0.9011/0.9012 and correlations 0.946/0.961 are reconstructed. Condition-bootstrap intervals and nominal p values describe related benchmark conditions, not independent deployment populations.
 
 All 480 condition-seed-budget allocations yield 960 matching workflow label counts. The 120 archived class counts at 10% also agree. Counts include indicators for the primary pooled-small-class fallback. The actual primary label range is 100–48,000; the additional one-label-floor range is 26–48,000.
 
@@ -30,17 +30,7 @@ The method interface and its 300 paired example evaluations belong to the additi
 
 ## Full original subgroup aggregates
 
-The complete original subgroup CSV is available at a fixed public Git commit;
-subgroup-source.json supplies its URL, exact byte count and SHA-256. It and the
-derived full CSV are not bundled because they exceed the source upload limit.
-The original remains independently downloadable and byte-verifiable. Rebuild:
-
-```sh
-python fetch_and_rebuild_subgroups.py
-```
-
-This downloads original aggregate measurements (not raw participant records),
-then preserves the primary observations, labels inherited parent-run fields
-and computes subgroup set size as two minus singleton fraction. Current S18
-and its table source provide the manuscript summaries. All local original
-and previously supplied complete evidence remains preserved.
+The original 26,175-row subgroup CSV is bundled. Run
+`python fetch_and_rebuild_subgroups.py` to verify its hash and derive 19,435
+primary rows. The script uses the pinned public commit in subgroup-source.json
+only if the input is absent. See S18 for the summarized evidence.

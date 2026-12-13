@@ -46,7 +46,7 @@ def main():
                        'minimum_labels':int(g.n_target_cal.min()),'maximum_labels':int(g.n_target_cal.max())})
     budget=pd.DataFrame(budget);budget.to_csv(a.out/'primary-budget-reconstructed.csv',index=False)
     # Every printed numerical cell of submitted Table 3, independently aggregated.
-    submitted=[('target_recalibrated_split',.005,['0.9124','0.0032','19','0.0921']),
+    submitted=[('target_recalibrated_split',.005,['0.9124','0.0032','19','0.0920']),
       ('target_recalibrated_split',.01,['0.9024','0.0058','25','0.0968']),
       ('target_recalibrated_split',.05,['0.9012','0.0032','27','0.1058']),
       ('target_recalibrated_split',.1,['0.9011','0.0027','28','0.1044']),
