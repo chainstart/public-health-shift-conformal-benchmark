@@ -1,7 +1,8 @@
 # Reproduce the health study
 
-[Support 1.4.22](https://doi.org/10.5281/zenodo.25146676) retains the results
-and separate supplementary PDF from [1.4.21](https://doi.org/10.5281/zenodo.24359089).
+[Support 1.4.23](https://doi.org/10.5281/zenodo.25147037) includes the reproduction tools
+from [1.4.22](https://doi.org/10.5281/zenodo.25146676) and a separate supplementary
+PDF labelled 1.4.23. Only the version label changed in the article.
 Start in this directory (GitHub examples/health-study or Zenodo health-study).
 Use Python 3.12 and a fresh output directory for every run.
 

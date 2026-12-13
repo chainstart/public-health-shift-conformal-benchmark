@@ -12,11 +12,11 @@ primary analysis and separately labelled additional experiments.
 | Additional basic-method budgets | `examples/health-study/results/` | Follow the named protocol and `REPRODUCE.md` |
 | Fixed-300 nine-method comparison | `examples/health-study/results/matched/` | Stronger comparator reference; preserve labels and optimizer settings |
 | Cardiac and sepsis extensions | `examples/health-study/institutional/` | Separate external case studies |
-| Complete supplementary article | [`supplementary/`](supplementary/README.md) | Sections S1–S21 in the author-authorized public PDF; archived as a separate file in Zenodo v1.4.21 (DOI 10.5281/zenodo.24359089) |
+| Complete supplementary article | [`supplementary/`](supplementary/README.md) | Sections S1–S21 in the author-authorized public PDF; archived as a separate file in Zenodo v1.4.23 (DOI 10.5281/zenodo.25147037) |
 
 `examples/health-study/` is derived from the v1.4.15 experiment code, with article documents excluded;
-current manuscript-free support is v1.4.22,
-[10.5281/zenodo.25146676](https://doi.org/10.5281/zenodo.25146676).
+current manuscript-free support is v1.4.23,
+[10.5281/zenodo.25147037](https://doi.org/10.5281/zenodo.25147037).
 It includes code and small derived reference summaries, not raw patient records,
 trained weights or prediction arrays. The source archive's inventory and
 reproduction instructions retain their original meaning within this directory.

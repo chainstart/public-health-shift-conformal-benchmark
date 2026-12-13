@@ -12,7 +12,7 @@ figures and experimental records are examples of benchmark outputs.
 
 ## Supplementary article
 
-[Read the complete supplementary article (Sections S1–S21)](docs/supplementary/20260706-ai-health-conformal-deployment-shift-v1.4.21-supplementary.pdf). The same PDF is separately downloadable from [Zenodo supporting release v1.4.21](https://doi.org/10.5281/zenodo.24359089).
+[Read the complete supplementary article (Sections S1–S21)](docs/supplementary/20260706-ai-health-conformal-deployment-shift-v1.4.23-supplementary.pdf). The same PDF is separately downloadable from [Zenodo supporting release v1.4.23](https://doi.org/10.5281/zenodo.25147037).
 
 ## Start here
 
@@ -88,10 +88,10 @@ controls. Independent cardiac and sepsis extensions are separate case studies.
 
 The maintained interface is version **2.0.0**. The immutable historical
 [`paper-release`](https://github.com/chainstart/public-health-shift-conformal-benchmark/releases/tag/paper-release)
-remains available. The latest published code-and-results support archive is **v1.4.22**,
-[DOI 10.5281/zenodo.25146676](https://doi.org/10.5281/zenodo.25146676).
+remains available. The latest published code-and-results support archive is **v1.4.23**,
+[DOI 10.5281/zenodo.25147037](https://doi.org/10.5281/zenodo.25147037).
 The interface and the paper-support archive have separate version numbers.
-Support v1.4.22 retains the scientific code and results. The supplementary PDF is a separate file.
+Support v1.4.23 retains the scientific code and results. The supplementary PDF is a separate file.
 See [verified scope](docs/VERIFICATION.md) and the [fixed-300 reference run](reference/fixed300/README.md).
 Use [CITATION.cff](CITATION.cff), and report the exact commit/tag, protocol,
 cohort inputs, model seeds, calibration budget and method information access.

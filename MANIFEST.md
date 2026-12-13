@@ -2,7 +2,7 @@
 
 Version 2.0.0, 2026-10-19. The maintained benchmark is `benchmark/`, its user
 instructions are in `README.md` and `docs/`, and its method example is
-`examples/source_split.py`. The experimental case study (support 1.4.22, derived from 1.4.15) with manuscript text excluded
+`examples/source_split.py`. The experimental case study (support 1.4.23, derived from 1.4.15) with manuscript text excluded
 is `examples/health-study/`; see its own `CONTENTS.md` and `UPSTREAM.json`.
 
 The complete previous GitHub tree, including original scripts, result CSVs,

@@ -1,5 +1,9 @@
 # Supplementary article
 
-The complete Sections S1–S21, including supplementary tables, figures and references, are available in [20260706-ai-health-conformal-deployment-shift-v1.4.21-supplementary.pdf](20260706-ai-health-conformal-deployment-shift-v1.4.21-supplementary.pdf). The PDF title page and filename identify supplementary version 1.4.21. Support release [1.4.22](https://doi.org/10.5281/zenodo.25146676) retains this exact PDF alongside the revised software. Version 1.4.21 is a layout repair of version 1.4.20 (2.5 cm page margins; table overflow and overlapping columns removed); its text, numerical values and section, table and figure numbering are unchanged. Earlier PDFs are kept alongside for reference.
+Download [the complete supplementary article, Sections S1–S21](20260706-ai-health-conformal-deployment-shift-v1.4.23-supplementary.pdf).
+The same PDF and its [SHA-256 checksum](20260706-ai-health-conformal-deployment-shift-v1.4.23-supplementary.pdf.sha256) are distributed
+in [Zenodo support 1.4.23](https://doi.org/10.5281/zenodo.25147037).
 
-Archived with the unchanged v1.4.16 code/results package in Zenodo supporting release v1.4.21: https://doi.org/10.5281/zenodo.24359089 . On that record, choose the separately listed PDF file with the exact name above. The PDF bytes are identical on both platforms; the adjacent SHA-256 file fixes their identity. The maintained benchmark interface remains v2.0.0.
+Version 1.4.23 aligns the title page and filename with the support release.
+The scientific content and layout are unchanged from supplementary article 1.4.21.
+Earlier PDFs remain available for reference. The benchmark interface remains v2.0.0.

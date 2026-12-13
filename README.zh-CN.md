@@ -14,7 +14,7 @@
 
 ## 补充材料
 
-[阅读完整的补充文章（第 S1–S21 节）](docs/supplementary/20260706-ai-health-conformal-deployment-shift-v1.4.21-supplementary.pdf)。同一 PDF 也可从 [Zenodo 支撑材料发布版本 v1.4.21](https://doi.org/10.5281/zenodo.24359089) 单独下载。
+[阅读完整的补充文章（第 S1–S21 节）](docs/supplementary/20260706-ai-health-conformal-deployment-shift-v1.4.23-supplementary.pdf)。同一 PDF 也可从 [Zenodo 支撑材料发布版本 v1.4.23](https://doi.org/10.5281/zenodo.25147037) 单独下载。
 
 ## 从接入自己的方法开始
 
@@ -56,5 +56,5 @@ python -m benchmark compare --input work/health/results.csv --out work/health/co
 原论文主分析与新增 outcome-blind 协议有明确区别，不能混用结果。
 见 [协议说明](examples/health-study/PROTOCOL_MAP.md) 和 [基准定义](docs/BENCHMARK.md)。
 
-GitHub 接口版本为 2.0.0。Zenodo 代码与结果支撑包版本为 1.4.22，
-DOI [10.5281/zenodo.25146676](https://doi.org/10.5281/zenodo.25146676)。两者版本分别管理。
+GitHub 接口版本为 2.0.0。Zenodo 代码与结果支撑包版本为 1.4.23，
+DOI [10.5281/zenodo.25147037](https://doi.org/10.5281/zenodo.25147037)。两者版本分别管理。
